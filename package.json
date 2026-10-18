@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build:client": "vite build",
-    "build:server": "vite build --ssr src/entry-server.tsx --outDir dist-ssr",
-    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.js",
+    "dev": "node init && vite",
+    "build:client": "node init && vite build",
+    "build:server": "node init && vite build --ssr src/entry-server.tsx --outDir dist-ssr",
+    "build": "node init && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.js",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
     "preview": "vite preview"
   },
